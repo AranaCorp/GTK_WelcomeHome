@@ -107,10 +107,10 @@ You can send commands via the serial interface:
 | Widget              | Description |
 |----------------------|-------------|
 | Checkbox             | Simulate button pressed/released (`btn in/out`) |
-| Button           | Simulate activation (`cmd on/off`) |
+| Button Start         | Simulate activation (`cmd on/off`) |
 | Entry delay    | Set safety delay (s), saved to EEPROM (`set_delay`) |
 | Entry analog   | Set analog value (`set_analog`) |
-| `sync <timestamp>`   | Synchronize RTC |
+| Button Sync    | Synchronize RTC |
 ---
 
 <!-- ROADMAP -->
